@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="120">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b6fb6"/>
+      <stop offset="1" stop-color="#d6473a"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="12" fill="#ffffff"/>
+  <g transform="translate(16,20)">
+    <rect width="72" height="72" rx="12" fill="url(#g)"/>
+    <text x="96" y="44" font-family="Segoe UI, Arial" font-size="20" fill="#10222b" font-weight="700">ConectaONG</text>
+    <text x="96" y="70" font-family="Segoe UI, Arial" font-size="12" fill="#6b6f76">Campanha do Agasalho</text>
+  </g>
+</svg>
